@@ -1,0 +1,75 @@
+$maincolor: #217BF4;
+.all{
+   background: linear-gradient(to right,rgba(255, 255, 255, 1),rgba(212, 231, 254, 1));
+}
+@mixin container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+@mixin buttons{
+    background-color: $maincolor;
+    padding: 15px 40px;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    @include container();
+    div{
+        display: flex;
+        gap: 50px;
+        align-items: center;
+        nav{
+            display: flex;
+            gap: 20px;
+        }
+    }
+    input{
+        border: none;
+        outline: none;
+        border-bottom: 1px solid gray;
+    }
+
+}
+.section1{
+    @include container();
+    aside{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: start;
+        h1{
+            font-size: 50px;
+        }
+        button{
+            @include buttons();
+            background-color: #E8F1FE;
+            color: $maincolor;
+        }
+        div{
+            button:first-child{
+                @include buttons;
+            }
+            button:last-child{
+                @include buttons;
+                background-color: white;
+                border: 1px solid $maincolor;
+                color: $maincolor;
+            }
+        }
+    }
+}
+.khat{
+    width: 1200px;
+    border: 1px solid rgb(182, 230, 245);
+    margin: auto;
+}
