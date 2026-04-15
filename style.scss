@@ -2,6 +2,11 @@ $maincolor: #217BF4;
 .all{
    background: linear-gradient(to right,rgba(255, 255, 255, 1),rgba(212, 231, 254, 1));
 }
+@mixin dis{
+    display: flex;
+     flex-direction: column;
+     row-gap: 20px;
+}
 @mixin container{
     display: flex;
     justify-content: space-between;
@@ -73,3 +78,35 @@ header{
     border: 1px solid rgb(182, 230, 245);
     margin: auto;
 }
+.alldiv1{
+        @include container();
+        
+     
+     .alldiv{
+        @include dis ();
+        h2{
+            color: blue;
+        }
+        h1{
+            font-size: 40px;
+            width: 400px;
+        }
+        h3{
+            width: 350px;
+            color: gray;
+        }
+        p{
+            font-size: 20px;
+        }
+     }
+     .img1{
+        display: flex;
+        gap: 20px;
+            align-items: center;
+        div{
+            display: flex;
+            flex-direction: column;
+            row-gap: 20px;
+        }
+     }
+    }
