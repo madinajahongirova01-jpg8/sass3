@@ -141,6 +141,9 @@ header input {
       -ms-flex-direction: column;
           flex-direction: column;
   row-gap: 20px;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
 }
 
 .alldiv1 .alldiv h2 {
@@ -180,5 +183,578 @@ header input {
       -ms-flex-direction: column;
           flex-direction: column;
   row-gap: 20px;
+}
+
+.alldiv2 {
+  width: 270px;
+  height: 200px;
+  border-radius: 10px;
+  padding: 20px;
+  -webkit-box-shadow: 0px 0px 10px #d5cdcd;
+          box-shadow: 0px 0px 10px #d5cdcd;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 10px;
+}
+
+.alldiv2 div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 10px;
+}
+
+.alldiv2 div p {
+  font-size: 20px;
+  margin-top: 5px;
+}
+
+.alldiv2 div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.alldiv2 div h3 {
+  color: #0adfdf;
+  margin-top: 10px;
+}
+
+.alldiv2 div h5 {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.alldiv2 h4 {
+  width: 270px;
+  color: #a59f9f;
+}
+
+.alldiv2 h6 {
+  font-size: 17px;
+  color: #0adfdf;
+}
+
+.alll {
+  margin-top: 100px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+}
+
+.alldiv3 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 20px;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  margin-top: 100px;
+}
+
+.alldiv3 h2 {
+  color: blue;
+}
+
+.alldiv3 h1 {
+  font-size: 40px;
+  width: 400px;
+}
+
+.alldiv3 h3 {
+  width: 350px;
+  color: gray;
+}
+
+.alldiv3 p {
+  font-size: 20px;
+}
+
+button {
+  background-color: #217BF4;
+  padding: 15px 40px;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+}
+
+.akl {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.alldiv4 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 20px;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  margin-top: 90px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.alldiv4 h2 {
+  color: #00aeff;
+}
+
+.alldiv4 h1 {
+  text-align: center;
+  font-size: 40px;
+  width: 500px;
+}
+
+.alldiv4 h3 {
+  text-align: center;
+  width: 450px;
+  color: gray;
+}
+
+.alldiv4 p {
+  font-size: 20px;
+}
+
+.akl {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.box {
+  padding: 30px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 450px;
+  height: 80px;
+  border-radius: 10px;
+  -webkit-box-shadow: 0px 0px 10px #d5cdcd;
+          box-shadow: 0px 0px 10px #d5cdcd;
+}
+
+.box img {
+  width: 100px;
+  height: 100px;
+}
+
+.box div {
+  margin-top: 5px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 10px;
+}
+
+.box div h3 {
+  font-size: 25px;
+}
+
+.box div p {
+  width: 310px;
+  color: #868686;
+}
+
+.dis1 {
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 30px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.alldis {
+  margin-top: 50px;
+}
+
+.width {
+  margin: auto;
+  margin-top: 50px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 70px;
+  padding: 10px;
+  width: 420px;
+  border-radius: 15px;
+  background-color: #F0F4F8;
+}
+
+.width p {
+  margin-top: 13px;
+  font-size: 20px;
+  margin-left: 15px;
+}
+
+.allsurat {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  margin-top: 50px;
+  gap: 25px;
+}
+
+.surat {
+  width: 230px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 10px;
+  -webkit-box-shadow: 0px 0px 10px #d5cdcd;
+          box-shadow: 0px 0px 10px #d5cdcd;
+}
+
+.surat img {
+  width: 170px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.surat div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 10px;
+  text-align: center;
+}
+
+.syrat {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.img2 {
+  width: 800px;
+}
+
+.alldiv5 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 20px;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  margin-top: 100px;
+}
+
+.alldiv5 h2 {
+  color: blue;
+}
+
+.alldiv5 h1 {
+  font-size: 40px;
+  width: 400px;
+}
+
+.alldiv5 h3 {
+  width: 350px;
+  color: gray;
+}
+
+.alldiv5 p {
+  font-size: 20px;
+}
+
+.cont {
+  background-color: #e5f0fd;
+  margin-top: 100px;
+}
+
+.salom {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.boxx {
+  margin-top: 100px;
+}
+
+.boxx img {
+  border-radius: 15px;
+}
+
+.boxx div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.boxx div img {
+  border-radius: 10px;
+  margin-top: 13px;
+}
+
+.boxx div h2 {
+  width: 220px;
+  font-size: 15px;
+}
+
+.boxx p {
+  font-size: 15px;
+  margin-left: 70px;
+  margin-top: 10px;
+  color: #217BF4;
+}
+
+.boxho {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 40px;
+}
+
+.poyon-loiha {
+  margin-top: 400px;
+  background-color: #2b2b39;
+  color: #ffffff;
+  font-family: sans-serif;
+  padding-top: 80px;
+}
+
+.poyon-loiha .konteyner {
+  max-width: 1100px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.poyon-loiha .kuti-asl {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  gap: 0;
+  padding-bottom: 80px;
+}
+
+.poyon-loiha .kuti-asl .sutun h3 {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.poyon-loiha .kuti-asl .sutun ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.poyon-loiha .kuti-asl .sutun ul li {
+  color: #e0e0e0;
+  font-size: 14px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.poyon-loiha .kuti-asl .sutun-obuna {
+  max-width: 350px;
+}
+
+.poyon-loiha .kuti-asl .sutun-obuna h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.poyon-loiha .kuti-asl .sutun-obuna p {
+  color: #e0e0e0;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.poyon-loiha .kuti-asl .sutun-obuna .forma {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 0;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.poyon-loiha .kuti-asl .sutun-obuna .forma input {
+  background: transparent;
+  border: none;
+  color: white;
+  padding-left: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  width: 100%;
+  outline: none;
+}
+
+.poyon-loiha .kuti-asl .sutun-obuna .forma button {
+  background-color: #ffffff;
+  color: #2b2b39;
+  padding-right: 25px;
+  padding-left: 25px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.poyon-loiha .zer-poyon {
+  background-color: #21212b;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.poyon-loiha .zer-poyon .flex-zer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 0;
+}
+
+.poyon-loiha .zer-poyon .agency {
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+.poyon-loiha .zer-poyon .logo-markaz {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+}
+
+.poyon-loiha .zer-poyon .logo-markaz .nom-logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.poyon-loiha .zer-poyon .shabakahoi-ijtimoiy {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 20px;
+}
+
+.poyon-loiha .zer-poyon .shabakahoi-ijtimoiy span {
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 16px;
 }
 /*# sourceMappingURL=style.css.map */
